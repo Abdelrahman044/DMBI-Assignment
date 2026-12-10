@@ -1,0 +1,1001 @@
+Order_Date,Region,Category,Segment,Sales,Quantity,Discount,Profit
+2025-04-13,North,Electronics,Consumer,783.94,14,0.1,145.42
+2026-03-12,North,Office Supplies,Consumer,238.31,7,0.0,52.29
+2025-09-28,North,Electronics,Home Office,1276.53,1,0.0,144.35
+2025-04-17,East,Electronics,Corporate,1996.56,1,0.2,335.94
+2025-03-13,East,Office Supplies,Corporate,1782.36,7,0.3,-102.99
+2026-12-02,West,Office Supplies,Consumer,173.05,10,0.2,-6.33
+2025-01-21,South,Office Supplies,Consumer,228.61,9,0.3,18.14
+2026-09-07,East,Electronics,Home Office,1037.04,7,0.3,19.57
+2025-05-02,East,Electronics,Consumer,773.46,10,0.2,125.51
+2026-04-12,South,Office Supplies,Home Office,619.34,5,0.1,59.36
+2025-08-03,East,Furniture,Corporate,738.46,8,0.2,-5.86
+2025-11-27,North,Office Supplies,Corporate,2018.53,2,0.2,321.17
+2026-04-04,North,Furniture,Home Office,2326.61,9,0.0,435.61
+2025-03-29,South,Furniture,Consumer,1042.5,6,0.0,101.43
+2026-01-08,West,Office Supplies,Corporate,2269.97,13,0.2,295.31
+2025-04-10,West,Office Supplies,Consumer,837.66,9,0.2,65.15
+2026-10-26,South,Office Supplies,Corporate,1217.27,2,0.0,244.77
+2025-05-11,South,Electronics,Home Office,603.77,3,0.3,9.19
+2026-10-24,North,Furniture,Home Office,1619.17,12,0.2,254.5
+2025-11-05,West,Electronics,Home Office,2448.5,8,0.1,507.8
+2025-12-10,East,Electronics,Corporate,1528.56,1,0.1,271.09
+2026-05-07,North,Office Supplies,Consumer,926.64,10,0.1,24.42
+2026-02-18,South,Electronics,Consumer,1637.15,7,0.2,261.47
+2026-01-21,West,Office Supplies,Consumer,351.16,7,0.3,23.79
+2025-07-11,East,Furniture,Corporate,2227.21,13,0.3,165.38
+2025-10-04,East,Office Supplies,Corporate,1282.56,1,0.0,180.51
+2025-06-10,North,Electronics,Corporate,1150.91,9,0.2,195.45
+2026-04-05,West,Electronics,Corporate,1485.37,8,0.3,120.82
+2025-11-10,West,Office Supplies,Corporate,1580.72,4,0.2,-34.54
+2025-01-22,South,Office Supplies,Consumer,225.85,10,0.0,34.32
+2025-09-10,West,Electronics,Corporate,1722.41,11,0.0,467.8
+2026-07-15,West,Furniture,Corporate,642.73,5,0.0,39.72
+2026-04-20,North,Furniture,Consumer,1799.18,2,0.1,432.44
+2025-02-28,West,Office Supplies,Corporate,2065.21,13,0.2,247.39
+2026-05-26,East,Furniture,Consumer,2019.7,9,0.0,419.78
+2026-11-13,North,Electronics,Consumer,1403.63,12,0.2,24.76
+2026-04-21,North,Office Supplies,Home Office,1324.42,12,0.1,82.38
+2026-12-01,South,Electronics,Home Office,400.05,6,0.1,94.22
+2025-07-09,West,Electronics,Home Office,1949.6,3,0.0,242.86
+2026-11-18,South,Furniture,Home Office,714.95,12,0.0,174.36
+2026-07-17,East,Office Supplies,Corporate,1266.9,7,0.3,-2.18
+2026-07-21,North,Office Supplies,Home Office,746.47,9,0.2,-11.34
+2025-09-01,North,Furniture,Consumer,377.88,3,0.0,19.91
+2026-05-20,North,Electronics,Corporate,1592.42,2,0.3,57.43
+2025-05-11,East,Electronics,Home Office,183.11,7,0.2,35.51
+2026-04-30,East,Electronics,Consumer,1884.18,7,0.0,268.09
+2026-10-09,South,Electronics,Corporate,828.09,4,0.3,-8.86
+2025-01-21,South,Office Supplies,Corporate,50.33,11,0.3,-0.7
+2025-06-16,South,Office Supplies,Home Office,1302.27,9,0.2,104.36
+2025-10-01,West,Furniture,Corporate,164.79,14,0.3,1.68
+2026-01-23,North,Furniture,Consumer,726.62,8,0.2,123.51
+2026-08-24,North,Office Supplies,Corporate,1782.09,13,0.2,136.12
+2025-11-12,South,Office Supplies,Consumer,203.59,13,0.2,15.66
+2025-01-14,North,Electronics,Corporate,2106.38,1,0.1,72.87
+2025-08-30,South,Electronics,Home Office,59.36,1,0.3,8.65
+2025-12-12,West,Furniture,Consumer,654.72,5,0.2,8.18
+2026-07-19,West,Office Supplies,Corporate,1865.21,6,0.0,127.47
+2025-12-06,East,Furniture,Corporate,824.86,3,0.1,136.75
+2025-04-02,West,Office Supplies,Corporate,299.64,13,0.1,44.6
+2026-01-02,South,Electronics,Consumer,932.57,9,0.3,3.53
+2026-03-31,West,Furniture,Consumer,712.46,12,0.2,39.58
+2026-03-04,East,Furniture,Consumer,2114.64,10,0.3,203.57
+2026-05-24,North,Office Supplies,Home Office,817.7,14,0.1,40.01
+2025-02-04,South,Electronics,Home Office,1982.88,6,0.2,307.47
+2025-07-25,North,Furniture,Consumer,2235.09,4,0.0,474.26
+2025-03-22,East,Electronics,Corporate,1112.85,12,0.2,60.92
+2026-07-16,East,Furniture,Home Office,2279.36,7,0.1,261.0
+2026-01-23,East,Electronics,Consumer,974.43,8,0.0,111.24
+2025-01-02,North,Office Supplies,Corporate,2411.99,9,0.2,332.92
+2026-01-25,North,Furniture,Home Office,268.76,13,0.0,47.9
+2026-07-20,North,Furniture,Corporate,1733.2,11,0.0,225.69
+2025-04-16,North,Electronics,Corporate,1259.84,6,0.1,187.73
+2026-04-22,East,Electronics,Corporate,999.74,6,0.0,298.86
+2026-12-04,East,Furniture,Corporate,1600.14,8,0.3,14.11
+2026-02-06,South,Office Supplies,Home Office,1774.45,12,0.1,408.43
+2026-12-31,South,Electronics,Home Office,60.69,5,0.3,-0.83
+2026-07-10,North,Electronics,Home Office,459.04,14,0.0,29.23
+2025-06-11,West,Electronics,Consumer,1796.96,3,0.3,-87.94
+2025-07-21,West,Furniture,Home Office,1682.64,12,0.2,92.0
+2025-09-27,East,Furniture,Corporate,2416.82,3,0.0,253.55
+2025-09-28,East,Furniture,Home Office,1914.54,13,0.2,-95.62
+2026-04-01,East,Furniture,Corporate,2379.39,6,0.3,306.35
+2026-04-07,South,Office Supplies,Consumer,1771.22,2,0.2,285.11
+2026-12-28,South,Office Supplies,Corporate,780.23,6,0.0,183.8
+2025-09-09,East,Furniture,Corporate,308.14,13,0.2,-2.48
+2026-12-03,East,Office Supplies,Corporate,1965.47,6,0.3,-137.4
+2025-10-23,East,Electronics,Consumer,1628.17,8,0.3,-135.3
+2026-12-26,West,Electronics,Home Office,168.06,7,0.3,13.61
+2026-12-21,South,Electronics,Home Office,932.12,8,0.0,263.05
+2025-12-04,West,Furniture,Consumer,2394.16,14,0.3,18.28
+2025-02-22,West,Electronics,Corporate,1275.98,9,0.0,101.8
+2025-08-05,East,Office Supplies,Home Office,1110.19,6,0.2,86.7
+2025-07-07,East,Furniture,Consumer,1171.36,14,0.3,-14.98
+2026-01-15,North,Office Supplies,Home Office,561.76,3,0.2,24.55
+2026-05-08,North,Electronics,Consumer,953.33,10,0.1,148.08
+2025-02-10,West,Electronics,Corporate,956.04,3,0.2,123.98
+2025-06-06,South,Electronics,Home Office,178.27,11,0.1,4.93
+2025-01-15,East,Furniture,Consumer,1930.54,12,0.2,-79.35
+2025-03-06,East,Office Supplies,Home Office,1070.44,1,0.0,319.61
+2026-06-05,West,Furniture,Home Office,2064.34,11,0.2,16.89
+2025-12-10,North,Furniture,Home Office,2133.35,13,0.0,135.38
+2025-05-09,South,Electronics,Home Office,569.39,5,0.0,55.5
+2026-10-10,North,Furniture,Consumer,1660.52,14,0.3,-149.88
+2026-04-17,North,Furniture,Corporate,1207.09,4,0.0,178.59
+2025-03-04,North,Electronics,Consumer,2206.38,9,0.1,442.6
+2025-05-19,North,Furniture,Consumer,578.56,9,0.3,-8.5
+2026-05-14,East,Electronics,Consumer,1710.64,14,0.3,18.9
+2026-08-16,East,Electronics,Corporate,1538.99,5,0.2,182.98
+2026-01-27,North,Electronics,Home Office,773.49,10,0.0,137.08
+2026-11-06,South,Electronics,Home Office,384.67,4,0.0,102.08
+2026-02-23,West,Furniture,Home Office,1646.52,7,0.1,356.49
+2025-10-16,South,Electronics,Corporate,1859.56,6,0.2,-88.37
+2026-01-14,South,Electronics,Home Office,823.29,4,0.2,118.97
+2026-05-05,South,Furniture,Corporate,1629.84,13,0.3,24.75
+2025-08-19,North,Furniture,Home Office,1018.07,13,0.3,149.87
+2025-02-10,East,Office Supplies,Home Office,1797.36,10,0.3,37.4
+2025-01-28,South,Furniture,Consumer,538.08,2,0.1,132.76
+2025-05-15,North,Furniture,Corporate,2231.03,1,0.1,420.87
+2025-07-20,South,Office Supplies,Consumer,754.15,4,0.3,-28.54
+2025-02-02,South,Furniture,Consumer,951.08,4,0.2,80.46
+2025-02-17,North,Furniture,Consumer,192.33,13,0.1,47.7
+2026-05-18,East,Furniture,Corporate,323.2,1,0.2,53.13
+2026-02-11,East,Furniture,Corporate,1313.86,6,0.2,-33.71
+2026-07-28,West,Office Supplies,Home Office,705.6,4,0.0,159.88
+2026-12-29,North,Furniture,Consumer,2096.93,1,0.3,-28.53
+2025-04-09,West,Furniture,Home Office,86.0,1,0.0,4.45
+2026-11-15,West,Office Supplies,Consumer,978.78,13,0.3,0.85
+2026-12-27,West,Electronics,Corporate,876.5,1,0.3,-36.21
+2026-07-01,East,Office Supplies,Corporate,97.35,8,0.2,15.06
+2026-09-05,North,Electronics,Corporate,354.7,10,0.3,-5.56
+2026-04-07,West,Office Supplies,Consumer,1063.42,8,0.2,166.83
+2026-10-05,North,Office Supplies,Corporate,1257.52,2,0.2,-62.69
+2025-01-05,North,Furniture,Consumer,1040.51,11,0.3,-23.98
+2025-08-06,East,Electronics,Home Office,1350.8,13,0.2,13.9
+2026-05-18,West,Furniture,Consumer,1508.07,7,0.2,12.66
+2026-02-02,West,Electronics,Home Office,74.31,14,0.2,-2.45
+2026-01-28,North,Office Supplies,Consumer,1187.03,8,0.1,55.53
+2025-07-26,South,Office Supplies,Home Office,2410.57,8,0.2,214.27
+2025-01-15,East,Electronics,Corporate,1321.63,11,0.1,96.27
+2026-07-08,East,Furniture,Home Office,1709.98,10,0.1,178.43
+2026-04-06,East,Furniture,Corporate,814.07,11,0.2,36.0
+2026-11-22,East,Furniture,Corporate,1946.28,13,0.2,328.88
+2026-07-29,West,Furniture,Home Office,1943.66,7,0.1,439.9
+2025-08-29,West,Office Supplies,Consumer,1327.18,5,0.1,163.56
+2026-07-18,South,Office Supplies,Consumer,2441.23,1,0.2,79.44
+2025-04-06,East,Office Supplies,Consumer,357.6,12,0.2,-8.33
+2026-04-30,East,Office Supplies,Consumer,91.52,9,0.3,12.66
+2026-02-11,North,Office Supplies,Consumer,1936.89,13,0.1,29.16
+2025-08-19,West,Furniture,Corporate,2027.53,7,0.1,150.87
+2026-10-17,East,Furniture,Consumer,344.51,2,0.3,-8.78
+2025-06-20,South,Furniture,Corporate,700.68,6,0.1,56.12
+2026-06-25,South,Furniture,Corporate,93.0,2,0.0,8.47
+2025-02-05,West,Office Supplies,Corporate,768.61,1,0.1,150.49
+2026-06-09,South,Office Supplies,Home Office,1944.2,14,0.3,-134.88
+2025-06-09,South,Office Supplies,Home Office,1319.0,7,0.0,275.31
+2026-11-30,West,Electronics,Corporate,902.83,13,0.2,-17.19
+2025-08-31,East,Furniture,Home Office,960.76,2,0.3,-79.13
+2025-03-27,East,Furniture,Consumer,53.32,13,0.3,6.79
+2026-08-01,South,Office Supplies,Consumer,784.51,14,0.2,-1.94
+2026-11-13,South,Furniture,Corporate,1633.82,14,0.3,172.06
+2026-07-11,East,Furniture,Consumer,2436.78,2,0.1,331.79
+2026-07-28,West,Office Supplies,Corporate,2125.3,13,0.2,-64.9
+2026-10-08,South,Electronics,Corporate,107.81,11,0.3,14.97
+2025-01-28,North,Electronics,Consumer,2251.47,5,0.2,26.43
+2026-09-12,West,Electronics,Home Office,1968.84,14,0.2,324.68
+2026-07-10,South,Office Supplies,Consumer,1961.92,5,0.2,-15.3
+2025-12-06,South,Furniture,Consumer,1172.09,7,0.0,308.83
+2025-11-27,North,Office Supplies,Corporate,1025.11,1,0.3,-99.12
+2026-10-02,North,Office Supplies,Corporate,792.14,8,0.0,140.96
+2026-05-21,East,Furniture,Corporate,210.95,3,0.3,19.48
+2025-12-14,West,Electronics,Corporate,609.18,4,0.1,142.36
+2026-04-18,West,Electronics,Home Office,654.18,9,0.1,148.7
+2025-08-19,East,Office Supplies,Home Office,1235.99,4,0.1,253.26
+2025-07-09,West,Electronics,Home Office,1881.24,10,0.3,229.6
+2025-08-13,West,Office Supplies,Corporate,1210.83,12,0.2,-0.24
+2026-01-20,West,Office Supplies,Corporate,191.72,5,0.2,4.03
+2026-01-12,West,Furniture,Corporate,2396.59,7,0.0,292.96
+2025-10-10,West,Furniture,Home Office,2359.67,4,0.0,340.41
+2026-09-25,North,Furniture,Corporate,1973.71,14,0.1,194.08
+2026-09-20,West,Office Supplies,Consumer,2478.75,1,0.0,461.39
+2025-09-16,North,Furniture,Consumer,1383.98,9,0.3,-83.08
+2025-12-25,West,Electronics,Corporate,2408.78,4,0.3,175.39
+2026-12-11,East,Electronics,Consumer,235.23,9,0.0,21.62
+2026-04-01,South,Office Supplies,Consumer,945.92,6,0.0,120.68
+2026-02-15,North,Office Supplies,Home Office,602.18,1,0.0,105.89
+2026-10-11,West,Furniture,Corporate,529.79,12,0.0,131.98
+2025-11-14,East,Office Supplies,Corporate,394.97,3,0.1,73.02
+2026-11-08,South,Office Supplies,Home Office,1574.91,11,0.1,254.16
+2025-08-13,North,Electronics,Consumer,1964.24,2,0.0,174.71
+2025-08-22,South,Electronics,Consumer,1466.83,9,0.3,53.92
+2026-11-15,East,Furniture,Corporate,410.06,12,0.1,8.96
+2026-10-26,North,Office Supplies,Consumer,2037.25,1,0.3,-11.53
+2026-01-09,South,Office Supplies,Home Office,1608.09,13,0.2,85.84
+2026-11-03,West,Electronics,Home Office,1001.01,14,0.3,-90.14
+2026-08-31,North,Office Supplies,Corporate,1701.62,9,0.0,201.64
+2026-04-17,South,Electronics,Home Office,686.77,9,0.2,129.74
+2025-08-21,East,Furniture,Home Office,895.72,8,0.1,213.55
+2026-11-23,East,Electronics,Corporate,2297.84,8,0.1,202.4
+2025-04-23,North,Office Supplies,Home Office,761.74,11,0.2,-29.88
+2026-05-12,South,Furniture,Home Office,1201.47,14,0.3,-66.35
+2026-03-18,North,Electronics,Home Office,2230.85,12,0.1,218.74
+2026-07-18,North,Electronics,Consumer,1783.92,1,0.0,511.89
+2025-09-25,South,Furniture,Corporate,202.4,11,0.2,-2.98
+2026-05-25,South,Furniture,Corporate,410.89,8,0.0,98.97
+2026-01-21,West,Electronics,Corporate,69.21,10,0.2,-1.58
+2026-01-22,South,Office Supplies,Consumer,1595.76,14,0.1,391.46
+2025-04-23,East,Electronics,Consumer,1146.8,3,0.3,-5.27
+2026-09-05,North,Furniture,Corporate,378.97,11,0.2,54.5
+2026-09-17,North,Electronics,Consumer,2396.94,7,0.2,85.45
+2025-03-22,East,Furniture,Corporate,1347.67,11,0.0,278.86
+2026-11-30,South,Furniture,Consumer,642.64,1,0.1,30.85
+2025-04-23,East,Office Supplies,Home Office,1276.48,1,0.0,110.42
+2025-01-02,East,Furniture,Home Office,1715.07,10,0.1,402.21
+2026-10-04,West,Furniture,Corporate,236.79,13,0.0,66.16
+2025-08-08,East,Office Supplies,Consumer,723.02,5,0.2,124.26
+2026-07-20,North,Furniture,Consumer,2027.07,5,0.0,418.3
+2025-08-13,East,Office Supplies,Home Office,1176.18,8,0.3,120.05
+2026-01-20,North,Office Supplies,Home Office,1389.11,7,0.1,23.97
+2026-02-07,North,Furniture,Consumer,1110.4,8,0.1,92.94
+2026-09-30,North,Furniture,Consumer,157.55,6,0.2,4.48
+2025-05-10,South,Electronics,Consumer,456.09,6,0.1,72.48
+2025-02-22,West,Office Supplies,Consumer,1141.58,2,0.3,-12.57
+2026-11-15,North,Electronics,Consumer,562.5,6,0.0,49.01
+2026-12-31,North,Furniture,Consumer,172.45,5,0.2,17.09
+2026-11-03,South,Electronics,Corporate,2116.94,13,0.3,219.31
+2026-12-11,North,Office Supplies,Consumer,2453.92,3,0.1,234.43
+2026-02-20,East,Electronics,Home Office,1993.2,6,0.1,65.91
+2025-09-04,East,Office Supplies,Corporate,2141.77,8,0.3,-108.86
+2026-03-15,West,Furniture,Consumer,642.84,9,0.0,70.31
+2025-07-22,North,Furniture,Home Office,2403.54,1,0.0,300.38
+2025-07-03,South,Office Supplies,Corporate,532.47,3,0.2,58.94
+2025-05-03,East,Furniture,Home Office,2381.0,3,0.1,357.71
+2026-02-05,South,Furniture,Consumer,2487.31,11,0.3,184.11
+2025-10-21,South,Furniture,Consumer,1793.72,8,0.0,252.24
+2025-10-07,East,Furniture,Consumer,2453.8,1,0.2,382.79
+2026-09-02,South,Office Supplies,Consumer,1445.37,5,0.1,73.75
+2025-07-17,East,Electronics,Corporate,685.88,3,0.1,80.43
+2026-05-26,South,Electronics,Corporate,1120.64,2,0.2,168.36
+2025-05-24,East,Furniture,Home Office,1504.22,8,0.2,-7.46
+2026-09-01,North,Electronics,Consumer,229.05,3,0.0,17.74
+2025-07-20,West,Electronics,Home Office,1574.74,7,0.3,190.42
+2025-05-04,East,Furniture,Corporate,2453.89,12,0.1,210.38
+2025-07-06,East,Furniture,Consumer,515.76,11,0.3,36.6
+2025-11-22,West,Electronics,Consumer,1991.86,1,0.1,12.62
+2026-04-09,East,Office Supplies,Corporate,2274.35,6,0.1,392.35
+2025-12-15,East,Furniture,Corporate,2362.07,3,0.3,-49.54
+2026-10-22,South,Office Supplies,Corporate,2402.33,8,0.2,-86.64
+2026-02-07,West,Electronics,Corporate,1327.58,6,0.0,268.77
+2025-12-12,North,Furniture,Corporate,2444.4,12,0.1,147.16
+2026-05-26,East,Office Supplies,Consumer,1905.41,2,0.2,88.99
+2025-05-27,West,Furniture,Corporate,446.1,6,0.1,8.99
+2025-05-28,South,Electronics,Consumer,1218.41,7,0.0,105.75
+2026-12-12,North,Office Supplies,Consumer,1809.91,5,0.1,134.83
+2026-05-04,West,Electronics,Corporate,655.98,3,0.0,47.52
+2026-10-02,North,Electronics,Corporate,1619.51,4,0.0,449.75
+2026-07-05,North,Furniture,Consumer,1683.17,4,0.1,2.54
+2025-12-04,North,Office Supplies,Corporate,448.61,6,0.1,54.27
+2026-10-03,East,Electronics,Corporate,1434.46,10,0.0,115.92
+2026-04-18,East,Electronics,Corporate,1940.49,1,0.2,52.24
+2025-05-31,South,Office Supplies,Home Office,1272.29,11,0.3,167.33
+2026-02-19,South,Electronics,Consumer,79.65,4,0.0,7.2
+2025-10-25,West,Electronics,Home Office,72.14,10,0.1,17.42
+2026-09-03,South,Office Supplies,Corporate,924.72,13,0.1,47.58
+2025-09-20,North,Office Supplies,Home Office,2319.18,4,0.2,314.0
+2025-05-24,North,Office Supplies,Corporate,610.26,10,0.3,22.38
+2025-12-12,East,Office Supplies,Home Office,1604.19,1,0.0,434.93
+2026-09-16,North,Furniture,Corporate,594.09,9,0.0,111.98
+2026-07-26,West,Office Supplies,Home Office,838.09,4,0.3,28.19
+2025-01-02,North,Furniture,Home Office,2127.7,7,0.0,210.35
+2025-10-31,North,Furniture,Home Office,1835.71,12,0.3,-107.28
+2025-09-11,West,Furniture,Consumer,283.73,14,0.1,65.01
+2026-10-14,South,Electronics,Home Office,1100.32,3,0.3,-19.85
+2026-03-29,South,Furniture,Consumer,121.47,10,0.0,17.37
+2025-02-06,West,Furniture,Corporate,1228.18,12,0.3,110.48
+2025-06-09,East,Electronics,Home Office,1672.96,3,0.2,58.06
+2025-01-09,North,Electronics,Corporate,340.33,14,0.1,81.0
+2025-08-21,West,Electronics,Corporate,757.77,8,0.1,139.79
+2025-04-09,North,Office Supplies,Home Office,1024.7,8,0.3,50.58
+2026-10-21,East,Electronics,Consumer,2302.85,11,0.0,622.28
+2025-07-27,North,Electronics,Home Office,2483.47,12,0.2,-93.37
+2025-05-11,West,Furniture,Corporate,160.03,1,0.1,10.28
+2026-02-08,North,Electronics,Corporate,1914.47,10,0.1,222.57
+2025-06-01,South,Office Supplies,Home Office,960.72,2,0.0,102.55
+2025-02-23,East,Electronics,Consumer,1011.52,8,0.0,238.69
+2025-04-30,East,Office Supplies,Consumer,1897.95,1,0.2,341.26
+2026-11-04,East,Electronics,Corporate,2300.14,12,0.3,13.67
+2026-09-20,West,Electronics,Corporate,2379.78,8,0.0,322.54
+2026-08-10,East,Electronics,Consumer,1463.95,8,0.3,205.52
+2026-09-17,South,Electronics,Home Office,924.95,2,0.2,56.62
+2026-02-24,West,Office Supplies,Corporate,1979.5,4,0.3,44.07
+2026-02-26,South,Office Supplies,Consumer,664.95,6,0.1,58.46
+2025-04-14,North,Furniture,Corporate,1431.98,12,0.3,182.42
+2025-09-11,North,Office Supplies,Home Office,928.52,11,0.2,85.65
+2025-08-15,North,Electronics,Consumer,1658.75,9,0.2,233.13
+2025-04-22,North,Furniture,Corporate,638.98,8,0.2,97.73
+2026-05-25,South,Furniture,Home Office,519.4,12,0.3,-7.55
+2026-04-18,West,Furniture,Corporate,2299.69,8,0.1,249.34
+2025-04-09,West,Electronics,Home Office,299.42,7,0.0,78.48
+2025-06-02,East,Office Supplies,Home Office,1289.6,14,0.1,117.11
+2025-12-04,South,Electronics,Consumer,591.09,13,0.3,58.21
+2026-12-07,North,Furniture,Home Office,145.38,9,0.3,19.66
+2025-06-12,South,Electronics,Corporate,138.25,2,0.0,28.45
+2026-12-21,East,Electronics,Home Office,479.29,3,0.3,40.93
+2026-11-12,East,Office Supplies,Home Office,2173.59,10,0.2,328.81
+2025-06-10,South,Office Supplies,Consumer,742.07,8,0.2,119.67
+2026-08-03,South,Furniture,Home Office,2378.62,14,0.2,115.99
+2026-02-02,South,Electronics,Home Office,1474.97,6,0.2,-54.85
+2025-10-04,West,Electronics,Corporate,1119.7,10,0.2,56.51
+2026-05-19,North,Office Supplies,Consumer,1471.22,9,0.3,100.69
+2026-01-27,South,Electronics,Consumer,1315.91,10,0.0,213.95
+2025-05-15,South,Electronics,Consumer,1909.0,4,0.0,452.89
+2025-07-14,South,Electronics,Home Office,742.12,8,0.2,29.12
+2026-02-05,East,Office Supplies,Consumer,914.97,10,0.3,53.7
+2026-10-02,East,Furniture,Home Office,2240.53,3,0.1,104.42
+2025-02-02,West,Furniture,Home Office,2368.82,3,0.1,443.78
+2026-11-19,North,Electronics,Corporate,2236.77,8,0.3,81.47
+2026-04-05,West,Furniture,Corporate,1077.65,5,0.2,1.09
+2026-04-15,North,Office Supplies,Corporate,1961.9,3,0.0,241.27
+2026-01-10,East,Office Supplies,Corporate,1217.02,10,0.3,106.07
+2025-01-22,East,Furniture,Corporate,1268.97,11,0.1,153.1
+2026-11-01,East,Furniture,Home Office,551.47,1,0.1,29.78
+2025-02-07,West,Electronics,Home Office,1498.27,3,0.1,362.31
+2025-08-18,South,Furniture,Consumer,506.03,12,0.2,65.17
+2025-12-31,South,Electronics,Home Office,862.33,9,0.1,206.34
+2026-07-17,East,Electronics,Home Office,2144.82,5,0.3,14.53
+2026-03-14,South,Office Supplies,Corporate,557.34,12,0.3,10.46
+2025-10-10,South,Office Supplies,Home Office,224.34,10,0.1,50.36
+2025-01-27,West,Office Supplies,Corporate,219.07,2,0.3,6.85
+2025-08-14,North,Office Supplies,Consumer,2354.92,7,0.1,416.4
+2025-10-04,East,Furniture,Consumer,1291.96,2,0.1,81.45
+2026-09-01,East,Office Supplies,Home Office,1053.06,4,0.0,170.26
+2025-10-11,West,Furniture,Consumer,2036.65,12,0.2,-38.98
+2026-04-26,West,Office Supplies,Home Office,2097.77,7,0.2,3.14
+2026-03-29,South,Furniture,Consumer,863.87,4,0.0,43.4
+2026-10-21,East,Electronics,Corporate,1749.36,7,0.0,104.64
+2026-05-31,North,Furniture,Corporate,1939.25,7,0.2,376.84
+2026-07-01,West,Furniture,Corporate,1653.89,1,0.1,100.21
+2025-07-11,North,Office Supplies,Corporate,421.41,6,0.1,69.88
+2025-02-18,North,Furniture,Home Office,2195.91,9,0.2,350.85
+2026-05-27,East,Electronics,Consumer,1370.78,2,0.1,188.71
+2025-01-17,East,Electronics,Home Office,742.06,14,0.0,65.51
+2025-06-21,West,Office Supplies,Corporate,1091.81,3,0.1,198.74
+2025-08-08,East,Electronics,Home Office,142.05,10,0.1,21.32
+2025-06-07,East,Furniture,Consumer,363.27,5,0.3,30.08
+2026-04-22,East,Electronics,Home Office,1925.59,9,0.3,178.0
+2025-02-15,North,Office Supplies,Consumer,50.03,4,0.3,7.2
+2026-01-08,West,Furniture,Home Office,1070.59,1,0.1,153.51
+2026-06-02,South,Office Supplies,Consumer,1330.15,4,0.2,47.1
+2025-04-09,North,Furniture,Consumer,183.85,6,0.0,39.0
+2025-02-06,East,Electronics,Corporate,2434.04,5,0.1,41.65
+2025-10-07,North,Office Supplies,Consumer,604.01,14,0.2,105.31
+2025-12-15,East,Office Supplies,Corporate,795.29,13,0.1,23.74
+2026-05-12,East,Furniture,Corporate,794.66,1,0.0,104.86
+2025-10-29,North,Office Supplies,Corporate,614.52,4,0.1,125.32
+2025-06-30,West,Furniture,Home Office,53.61,6,0.0,10.69
+2026-08-30,East,Furniture,Home Office,1836.89,13,0.1,180.77
+2025-04-09,West,Furniture,Home Office,2418.77,10,0.0,407.22
+2026-12-01,South,Furniture,Home Office,599.52,10,0.1,128.08
+2025-04-26,East,Electronics,Consumer,1674.47,14,0.0,226.06
+2025-07-10,West,Furniture,Consumer,1867.65,4,0.3,219.29
+2025-09-10,West,Office Supplies,Home Office,2128.64,14,0.1,46.9
+2025-06-10,South,Electronics,Consumer,1085.44,9,0.1,210.79
+2025-09-13,West,Office Supplies,Consumer,792.18,5,0.2,128.24
+2025-11-19,West,Electronics,Corporate,846.97,8,0.2,-3.85
+2025-05-08,South,Furniture,Corporate,1795.92,9,0.0,283.01
+2025-01-18,East,Electronics,Corporate,2051.11,10,0.1,84.86
+2026-07-20,West,Electronics,Corporate,494.95,5,0.0,112.18
+2026-07-24,West,Office Supplies,Consumer,958.81,6,0.3,32.44
+2025-11-19,West,Office Supplies,Home Office,2259.75,1,0.2,245.93
+2026-11-17,North,Furniture,Consumer,2026.4,11,0.0,200.86
+2026-09-18,South,Electronics,Consumer,2462.9,12,0.0,253.52
+2025-10-15,North,Electronics,Consumer,1897.91,7,0.2,-75.21
+2026-10-25,South,Electronics,Corporate,1013.33,4,0.1,81.59
+2026-10-01,East,Furniture,Corporate,1497.06,11,0.0,284.35
+2025-06-04,East,Furniture,Corporate,1669.48,2,0.2,274.6
+2026-05-05,West,Furniture,Home Office,242.22,5,0.1,40.39
+2026-01-21,South,Furniture,Consumer,1384.02,12,0.3,12.25
+2025-04-14,East,Furniture,Home Office,1787.84,3,0.2,336.61
+2026-01-28,South,Office Supplies,Corporate,459.94,6,0.0,105.7
+2025-09-03,East,Electronics,Home Office,1962.55,8,0.3,260.12
+2025-06-25,North,Electronics,Consumer,1480.24,7,0.1,195.24
+2025-02-08,East,Electronics,Consumer,2382.94,3,0.1,154.24
+2026-04-22,North,Electronics,Corporate,153.93,8,0.2,-5.66
+2026-11-13,East,Electronics,Corporate,700.05,2,0.2,92.07
+2026-06-22,West,Electronics,Home Office,1523.81,10,0.2,-29.98
+2026-02-12,North,Electronics,Corporate,776.57,9,0.1,58.78
+2026-06-09,East,Electronics,Corporate,1800.34,4,0.3,59.62
+2026-05-21,West,Office Supplies,Consumer,1909.56,1,0.1,269.45
+2025-02-05,North,Electronics,Corporate,301.16,8,0.0,60.28
+2026-11-16,West,Office Supplies,Corporate,1308.94,7,0.1,54.4
+2025-01-20,South,Furniture,Consumer,1296.78,11,0.0,187.95
+2025-11-17,South,Electronics,Consumer,954.74,13,0.3,51.84
+2026-05-27,North,Furniture,Home Office,2335.67,5,0.2,449.51
+2026-02-04,East,Furniture,Corporate,2077.39,10,0.2,274.02
+2026-10-16,North,Furniture,Consumer,1758.16,13,0.1,405.52
+2026-04-16,West,Office Supplies,Home Office,1800.1,5,0.2,253.01
+2025-05-23,East,Furniture,Home Office,1181.2,7,0.3,56.61
+2025-04-02,South,Furniture,Corporate,2306.44,5,0.2,-4.6
+2025-12-20,East,Furniture,Corporate,1751.76,8,0.1,291.97
+2026-12-28,South,Electronics,Home Office,1836.0,11,0.3,102.53
+2025-02-20,East,Electronics,Consumer,2161.14,13,0.0,433.56
+2026-10-27,East,Office Supplies,Home Office,721.48,6,0.1,88.34
+2026-11-29,East,Office Supplies,Corporate,2027.32,13,0.0,369.31
+2026-07-29,West,Electronics,Consumer,528.34,5,0.3,-8.66
+2025-07-09,West,Office Supplies,Consumer,896.09,9,0.1,116.34
+2025-05-05,North,Electronics,Home Office,872.25,11,0.1,43.08
+2025-05-30,North,Furniture,Corporate,2447.39,2,0.3,247.9
+2025-11-10,South,Furniture,Home Office,2148.52,1,0.2,-7.64
+2026-07-24,West,Office Supplies,Home Office,1767.87,8,0.1,37.55
+2025-12-08,South,Electronics,Home Office,1831.29,12,0.1,199.72
+2025-11-01,North,Electronics,Consumer,1427.08,3,0.0,306.22
+2026-11-23,South,Office Supplies,Consumer,2370.37,14,0.2,140.87
+2026-11-13,North,Electronics,Corporate,1265.83,11,0.0,150.87
+2025-02-23,West,Furniture,Corporate,982.27,12,0.0,186.18
+2026-03-20,East,Office Supplies,Home Office,449.44,12,0.2,16.52
+2026-09-05,West,Office Supplies,Home Office,1976.2,12,0.2,362.07
+2025-09-21,South,Electronics,Home Office,1849.39,7,0.3,241.64
+2025-02-22,South,Office Supplies,Corporate,991.67,10,0.2,74.96
+2026-07-26,West,Electronics,Consumer,111.72,13,0.1,9.16
+2026-09-12,West,Electronics,Consumer,2105.54,11,0.2,282.74
+2025-01-05,North,Electronics,Home Office,77.97,8,0.3,-7.08
+2025-04-13,South,Electronics,Home Office,1774.06,13,0.3,33.16
+2025-07-15,South,Electronics,Home Office,2427.13,13,0.3,-38.64
+2025-12-16,West,Office Supplies,Home Office,1122.27,6,0.2,202.16
+2025-02-16,East,Furniture,Corporate,625.68,12,0.2,-29.41
+2026-10-18,South,Furniture,Consumer,1776.93,10,0.0,334.42
+2025-09-26,East,Office Supplies,Home Office,2051.96,14,0.0,482.55
+2026-01-05,West,Office Supplies,Corporate,1388.75,9,0.1,168.39
+2026-09-28,West,Furniture,Home Office,2419.24,7,0.0,172.61
+2025-04-16,North,Furniture,Home Office,176.59,10,0.1,42.93
+2026-11-01,South,Furniture,Consumer,1286.75,5,0.3,37.96
+2026-10-21,East,Furniture,Home Office,1810.21,8,0.0,368.46
+2026-10-19,North,Furniture,Consumer,2163.47,2,0.2,19.8
+2025-04-30,South,Electronics,Consumer,489.18,7,0.0,83.59
+2026-08-27,North,Office Supplies,Consumer,2010.01,4,0.1,215.65
+2025-02-27,West,Electronics,Corporate,1404.13,9,0.0,96.5
+2025-12-12,South,Furniture,Corporate,1021.56,12,0.3,-75.04
+2026-04-19,North,Furniture,Consumer,372.7,1,0.2,59.4
+2025-04-27,North,Furniture,Home Office,2169.97,7,0.1,130.1
+2025-05-07,East,Electronics,Consumer,435.32,6,0.2,-0.55
+2026-01-28,North,Electronics,Home Office,808.98,8,0.2,61.67
+2026-10-03,South,Furniture,Consumer,760.61,5,0.1,146.18
+2025-02-27,South,Electronics,Home Office,2184.96,1,0.2,-75.41
+2026-09-26,East,Electronics,Corporate,1698.12,1,0.2,159.97
+2026-05-28,South,Furniture,Home Office,2001.87,9,0.0,159.75
+2025-04-06,West,Electronics,Consumer,663.65,10,0.2,-27.13
+2026-09-30,South,Office Supplies,Corporate,1580.94,6,0.2,-58.2
+2025-04-28,South,Office Supplies,Home Office,1450.78,10,0.2,230.01
+2026-07-14,North,Office Supplies,Home Office,2090.43,5,0.2,-42.87
+2026-08-24,North,Office Supplies,Home Office,2269.91,1,0.1,25.62
+2026-05-03,South,Furniture,Home Office,79.78,6,0.3,0.76
+2025-08-25,East,Furniture,Home Office,1701.35,6,0.0,444.05
+2025-09-29,North,Furniture,Corporate,177.0,3,0.2,2.76
+2025-07-08,East,Office Supplies,Corporate,1394.7,13,0.2,77.31
+2026-12-05,South,Office Supplies,Corporate,754.7,8,0.1,7.53
+2026-03-23,South,Electronics,Corporate,801.6,14,0.3,9.84
+2026-08-04,West,Electronics,Consumer,914.75,1,0.2,86.36
+2025-09-04,North,Office Supplies,Corporate,1572.17,1,0.1,224.39
+2025-03-17,South,Office Supplies,Home Office,868.42,6,0.0,115.59
+2025-06-03,West,Office Supplies,Home Office,1845.11,10,0.0,237.8
+2026-10-18,North,Office Supplies,Corporate,1041.09,13,0.2,-24.3
+2026-03-11,South,Electronics,Home Office,217.47,1,0.2,9.07
+2025-03-27,South,Office Supplies,Corporate,1970.21,6,0.3,-148.01
+2026-11-28,North,Electronics,Home Office,750.11,1,0.3,68.75
+2025-10-12,North,Office Supplies,Consumer,1110.28,14,0.2,212.69
+2025-08-08,North,Office Supplies,Consumer,1729.34,13,0.1,419.4
+2025-03-10,South,Office Supplies,Corporate,864.52,6,0.3,100.52
+2025-02-16,South,Electronics,Corporate,188.63,3,0.2,18.9
+2025-04-04,West,Electronics,Corporate,966.11,14,0.3,72.67
+2026-03-29,East,Furniture,Home Office,2363.9,14,0.2,50.35
+2025-07-23,North,Office Supplies,Corporate,1622.25,8,0.0,336.93
+2025-08-06,South,Furniture,Consumer,1695.12,13,0.2,108.34
+2026-04-19,South,Furniture,Home Office,1599.09,6,0.0,272.65
+2026-03-08,North,Electronics,Corporate,537.53,13,0.3,48.08
+2025-12-07,East,Electronics,Home Office,1074.92,11,0.2,22.01
+2026-07-05,North,Furniture,Home Office,1889.8,13,0.3,-38.72
+2026-09-04,East,Office Supplies,Corporate,298.36,1,0.0,83.89
+2025-10-16,South,Electronics,Home Office,730.74,5,0.2,-26.27
+2025-09-11,East,Office Supplies,Consumer,726.98,8,0.3,15.56
+2025-12-23,West,Office Supplies,Consumer,1108.45,3,0.0,308.37
+2025-01-23,South,Furniture,Home Office,2451.9,12,0.3,128.95
+2026-06-06,West,Furniture,Corporate,215.38,6,0.1,29.42
+2025-04-10,North,Furniture,Home Office,1320.82,5,0.0,148.51
+2025-06-29,North,Furniture,Consumer,489.44,6,0.0,66.48
+2025-08-11,North,Electronics,Home Office,2428.16,10,0.0,638.64
+2026-10-21,East,Electronics,Home Office,327.59,1,0.2,29.42
+2026-03-18,South,Furniture,Consumer,1038.82,7,0.2,81.74
+2026-08-31,North,Electronics,Home Office,1857.82,9,0.2,-46.64
+2025-11-21,North,Furniture,Home Office,1776.16,2,0.1,7.12
+2026-05-31,South,Office Supplies,Corporate,1085.69,10,0.1,261.57
+2025-01-16,North,Office Supplies,Corporate,898.98,5,0.0,129.67
+2025-12-02,West,Office Supplies,Consumer,1024.15,10,0.1,154.45
+2025-09-15,South,Furniture,Consumer,697.48,4,0.3,-55.85
+2026-05-12,South,Office Supplies,Consumer,553.07,6,0.0,122.11
+2025-06-09,South,Electronics,Corporate,1233.45,6,0.0,349.24
+2026-04-20,West,Office Supplies,Consumer,707.91,11,0.3,31.09
+2026-10-26,South,Office Supplies,Consumer,754.28,2,0.0,61.5
+2026-11-21,West,Office Supplies,Consumer,1659.05,2,0.1,241.28
+2026-11-06,South,Electronics,Corporate,2422.92,4,0.2,343.05
+2026-01-15,East,Furniture,Home Office,1528.91,1,0.3,2.45
+2026-06-29,North,Electronics,Consumer,238.6,9,0.1,52.48
+2026-11-22,East,Furniture,Home Office,235.18,14,0.3,14.62
+2026-03-03,North,Furniture,Consumer,2380.99,14,0.3,297.18
+2026-09-05,West,Office Supplies,Home Office,778.36,13,0.0,160.25
+2025-09-25,East,Furniture,Corporate,275.56,7,0.0,22.82
+2026-07-31,South,Electronics,Corporate,1517.66,12,0.1,117.5
+2026-02-21,North,Electronics,Consumer,1577.94,7,0.3,-78.19
+2025-06-17,North,Furniture,Home Office,1638.84,3,0.0,454.3
+2025-02-12,East,Office Supplies,Corporate,705.13,11,0.0,169.3
+2026-07-10,West,Office Supplies,Consumer,87.02,12,0.3,6.01
+2025-10-12,East,Electronics,Consumer,2414.29,3,0.1,181.65
+2026-02-01,West,Office Supplies,Corporate,664.69,1,0.1,30.58
+2025-01-12,West,Furniture,Corporate,1706.26,3,0.3,152.05
+2026-08-30,North,Furniture,Consumer,1781.24,3,0.1,211.15
+2025-10-29,East,Electronics,Home Office,1544.52,4,0.0,164.41
+2025-09-10,East,Furniture,Home Office,816.62,4,0.3,44.22
+2026-05-14,West,Electronics,Home Office,714.19,3,0.0,42.91
+2025-02-04,East,Furniture,Consumer,1514.29,10,0.2,47.76
+2026-12-28,South,Electronics,Corporate,2171.93,12,0.2,145.82
+2025-03-31,South,Office Supplies,Consumer,2369.5,8,0.1,87.65
+2026-08-28,East,Furniture,Corporate,309.47,8,0.2,60.71
+2026-08-25,East,Furniture,Home Office,429.33,13,0.0,43.91
+2026-02-22,West,Electronics,Home Office,2364.6,13,0.2,-41.17
+2025-04-25,South,Electronics,Corporate,1854.51,1,0.0,187.09
+2026-09-09,South,Furniture,Corporate,2213.33,7,0.1,425.55
+2025-07-15,North,Electronics,Consumer,546.45,11,0.1,58.13
+2026-05-16,West,Furniture,Home Office,1489.59,2,0.0,285.04
+2026-09-18,North,Office Supplies,Consumer,1767.79,1,0.2,-79.1
+2026-05-08,South,Electronics,Consumer,1716.27,3,0.1,14.77
+2025-03-16,West,Furniture,Consumer,1049.97,4,0.3,12.03
+2026-02-17,East,Office Supplies,Home Office,87.72,13,0.1,17.91
+2026-01-11,West,Office Supplies,Consumer,1478.17,6,0.2,253.22
+2026-02-24,East,Furniture,Consumer,670.1,10,0.3,-52.48
+2026-12-30,East,Electronics,Consumer,1153.12,14,0.2,97.54
+2025-10-04,West,Furniture,Consumer,2396.07,5,0.0,666.84
+2026-11-07,East,Office Supplies,Consumer,1027.64,14,0.3,-3.09
+2026-01-29,North,Furniture,Consumer,2107.51,4,0.2,331.7
+2026-04-02,South,Electronics,Home Office,511.92,8,0.3,-34.08
+2025-07-11,East,Office Supplies,Consumer,1697.53,11,0.2,312.09
+2026-11-20,North,Furniture,Corporate,2443.67,12,0.3,214.69
+2025-04-09,East,Electronics,Consumer,299.64,14,0.2,55.53
+2026-07-02,South,Office Supplies,Consumer,70.38,4,0.0,15.42
+2025-04-06,North,Electronics,Home Office,1112.28,13,0.3,-10.18
+2026-10-26,South,Office Supplies,Home Office,276.93,10,0.3,37.26
+2026-10-25,South,Furniture,Corporate,1883.54,12,0.3,-58.59
+2025-07-09,North,Electronics,Corporate,2290.64,13,0.3,-38.84
+2025-02-06,North,Office Supplies,Home Office,1113.35,2,0.0,250.73
+2026-01-04,North,Electronics,Home Office,683.84,3,0.3,62.45
+2026-11-26,West,Electronics,Consumer,1114.29,6,0.1,258.91
+2026-06-09,North,Furniture,Home Office,1822.45,8,0.0,184.43
+2025-10-06,North,Electronics,Corporate,72.18,8,0.1,14.4
+2025-08-05,North,Office Supplies,Consumer,1494.16,11,0.3,126.46
+2025-09-30,North,Office Supplies,Corporate,1552.56,9,0.2,-52.87
+2025-03-03,East,Office Supplies,Consumer,1612.34,7,0.1,156.08
+2026-08-19,West,Office Supplies,Home Office,642.95,13,0.3,-18.84
+2026-12-30,South,Furniture,Corporate,1799.43,2,0.1,136.98
+2025-12-08,North,Electronics,Consumer,273.91,8,0.3,39.92
+2026-02-01,East,Furniture,Consumer,538.21,7,0.3,32.67
+2026-11-30,East,Electronics,Home Office,2199.8,8,0.3,174.71
+2025-01-19,East,Electronics,Home Office,1859.87,12,0.2,361.1
+2025-06-26,South,Electronics,Home Office,83.68,3,0.1,7.89
+2026-09-04,North,Furniture,Corporate,658.52,7,0.0,164.93
+2026-01-31,West,Electronics,Consumer,575.3,10,0.0,91.26
+2026-03-21,West,Furniture,Home Office,713.48,13,0.0,190.77
+2025-08-21,East,Office Supplies,Corporate,656.52,9,0.0,62.48
+2025-03-17,South,Office Supplies,Corporate,203.19,3,0.3,27.82
+2025-09-22,South,Electronics,Corporate,1174.4,14,0.1,64.23
+2026-03-31,South,Furniture,Home Office,1845.2,10,0.1,150.49
+2026-12-19,West,Office Supplies,Home Office,1536.49,6,0.2,213.65
+2026-01-19,East,Furniture,Consumer,1698.54,2,0.1,167.2
+2026-07-18,North,Furniture,Consumer,248.82,2,0.1,37.83
+2026-05-21,West,Electronics,Home Office,2381.15,5,0.1,264.65
+2026-01-02,East,Office Supplies,Corporate,2104.3,5,0.2,285.33
+2025-05-24,East,Electronics,Corporate,2022.47,13,0.0,216.57
+2025-03-10,North,Electronics,Corporate,2066.31,7,0.1,30.2
+2025-04-09,North,Office Supplies,Consumer,2335.14,12,0.2,58.34
+2026-01-31,North,Office Supplies,Corporate,1383.42,2,0.2,94.87
+2025-01-25,South,Furniture,Consumer,540.69,11,0.3,-31.36
+2026-04-14,North,Office Supplies,Consumer,1561.12,14,0.2,60.41
+2026-04-29,East,Furniture,Corporate,1870.06,13,0.0,280.5
+2026-07-19,North,Furniture,Corporate,1857.9,7,0.1,26.66
+2025-05-31,East,Furniture,Home Office,1327.55,5,0.2,127.21
+2025-05-24,West,Office Supplies,Home Office,217.72,14,0.0,59.02
+2026-07-23,South,Electronics,Corporate,959.23,6,0.2,-11.57
+2025-02-08,West,Furniture,Consumer,2305.88,8,0.2,229.32
+2025-04-19,West,Electronics,Consumer,1481.9,10,0.2,172.17
+2026-11-24,East,Electronics,Consumer,1368.91,13,0.2,75.06
+2025-02-11,West,Office Supplies,Consumer,708.69,14,0.2,88.78
+2025-07-05,East,Electronics,Consumer,952.7,12,0.0,145.46
+2026-02-02,North,Electronics,Home Office,2243.6,4,0.1,283.05
+2025-08-11,North,Office Supplies,Corporate,1682.83,13,0.1,3.09
+2026-09-26,East,Furniture,Home Office,1979.1,7,0.1,342.25
+2025-05-13,North,Electronics,Consumer,1163.15,6,0.1,192.31
+2025-06-12,South,Office Supplies,Consumer,1594.11,10,0.0,95.01
+2025-08-03,West,Electronics,Consumer,658.54,2,0.3,-5.23
+2025-08-23,South,Electronics,Consumer,1778.38,8,0.3,257.43
+2026-10-20,West,Furniture,Corporate,1097.62,10,0.0,170.33
+2026-08-11,North,Electronics,Consumer,1134.24,9,0.0,199.04
+2025-01-09,South,Office Supplies,Corporate,1640.84,5,0.2,291.22
+2025-03-15,North,Electronics,Consumer,2343.89,10,0.2,303.1
+2026-05-07,West,Furniture,Corporate,206.82,4,0.2,19.75
+2025-09-10,East,Furniture,Home Office,2070.62,6,0.1,412.99
+2025-08-18,East,Office Supplies,Consumer,766.34,8,0.2,127.28
+2026-06-03,South,Furniture,Corporate,1137.6,11,0.3,16.18
+2025-06-23,North,Electronics,Home Office,103.69,3,0.1,12.32
+2026-10-15,North,Furniture,Consumer,787.56,10,0.2,36.63
+2025-06-17,South,Office Supplies,Consumer,1281.45,11,0.1,309.7
+2025-06-19,East,Furniture,Consumer,187.63,11,0.3,13.94
+2026-01-28,West,Furniture,Corporate,1253.18,1,0.2,-36.59
+2026-09-26,South,Furniture,Corporate,2321.42,4,0.3,268.68
+2025-07-13,West,Office Supplies,Home Office,308.21,4,0.3,6.21
+2026-06-01,East,Furniture,Corporate,1922.88,1,0.3,-159.24
+2025-01-29,North,Furniture,Corporate,1053.69,9,0.2,92.12
+2025-06-14,East,Electronics,Consumer,1655.18,3,0.0,255.38
+2026-02-26,South,Office Supplies,Consumer,687.58,5,0.2,116.5
+2025-12-05,North,Furniture,Consumer,440.76,6,0.3,-21.6
+2026-10-10,South,Office Supplies,Consumer,443.13,8,0.2,69.4
+2026-05-11,South,Furniture,Consumer,222.71,6,0.3,8.78
+2025-12-31,East,Furniture,Consumer,504.83,3,0.0,32.13
+2025-12-08,South,Furniture,Consumer,1677.34,6,0.1,407.53
+2026-05-15,East,Electronics,Home Office,2210.14,1,0.0,393.74
+2026-10-19,North,Electronics,Home Office,2044.61,4,0.0,250.91
+2026-05-26,East,Electronics,Home Office,1728.58,6,0.1,202.85
+2025-11-23,North,Office Supplies,Home Office,320.56,7,0.2,52.72
+2025-08-05,East,Office Supplies,Consumer,758.51,11,0.1,57.82
+2025-10-28,West,Electronics,Home Office,809.03,13,0.2,-1.48
+2025-05-12,West,Office Supplies,Consumer,662.39,11,0.2,-11.75
+2025-03-11,South,Furniture,Home Office,1311.76,10,0.3,-33.5
+2025-09-09,East,Furniture,Corporate,1362.11,3,0.3,129.42
+2026-02-19,East,Furniture,Home Office,924.37,9,0.1,108.99
+2026-03-21,North,Electronics,Home Office,916.78,12,0.0,97.98
+2025-07-01,South,Office Supplies,Consumer,2079.96,12,0.1,86.41
+2025-06-16,East,Electronics,Home Office,1983.77,7,0.2,65.83
+2025-04-01,South,Office Supplies,Corporate,804.1,14,0.3,108.54
+2026-12-15,West,Furniture,Consumer,2288.78,1,0.1,196.28
+2026-06-15,East,Electronics,Consumer,2384.4,2,0.1,589.02
+2025-02-08,East,Office Supplies,Home Office,850.52,1,0.3,18.12
+2025-05-06,South,Office Supplies,Consumer,918.34,11,0.3,-50.7
+2026-03-27,East,Furniture,Consumer,1288.8,9,0.3,158.25
+2025-06-22,South,Electronics,Consumer,2355.75,9,0.2,153.33
+2026-10-15,East,Electronics,Consumer,2196.98,7,0.3,170.09
+2025-08-08,North,Electronics,Consumer,301.29,10,0.0,89.16
+2026-09-30,South,Furniture,Consumer,1012.19,3,0.1,12.7
+2025-02-27,East,Electronics,Corporate,1405.76,13,0.3,-106.59
+2026-10-22,West,Furniture,Home Office,1282.67,5,0.3,102.76
+2026-04-21,East,Furniture,Corporate,524.96,4,0.2,10.74
+2026-04-01,West,Furniture,Consumer,2154.1,7,0.2,-8.45
+2025-12-27,West,Office Supplies,Consumer,1708.5,14,0.1,16.81
+2025-01-01,North,Electronics,Home Office,2102.88,9,0.0,116.63
+2026-01-22,South,Electronics,Corporate,2153.97,12,0.1,417.05
+2025-12-14,East,Furniture,Home Office,1883.47,2,0.3,-125.05
+2025-07-09,North,Furniture,Corporate,1126.07,13,0.0,187.98
+2026-05-20,East,Electronics,Consumer,1545.84,8,0.0,311.45
+2025-07-10,West,Furniture,Home Office,442.9,9,0.0,69.57
+2026-05-23,South,Electronics,Home Office,1700.43,10,0.0,96.54
+2026-01-04,East,Office Supplies,Consumer,489.17,14,0.1,95.82
+2026-02-13,East,Furniture,Home Office,1750.18,10,0.2,-82.91
+2025-04-27,West,Electronics,Corporate,612.52,9,0.2,86.04
+2025-05-14,East,Furniture,Corporate,338.0,14,0.3,41.68
+2025-02-27,East,Electronics,Corporate,454.95,10,0.2,26.48
+2026-07-10,West,Electronics,Corporate,54.88,14,0.2,4.6
+2026-11-16,North,Furniture,Consumer,1810.91,7,0.2,125.4
+2026-11-03,West,Office Supplies,Home Office,1844.38,9,0.2,87.24
+2025-06-22,North,Electronics,Corporate,1311.59,9,0.3,159.83
+2025-05-29,South,Electronics,Consumer,445.34,14,0.1,99.53
+2025-03-21,North,Electronics,Home Office,254.71,3,0.0,34.12
+2025-08-01,North,Office Supplies,Home Office,96.87,4,0.2,10.05
+2025-07-22,South,Office Supplies,Consumer,456.08,2,0.1,105.69
+2025-08-17,North,Furniture,Consumer,2232.6,10,0.2,425.34
+2026-11-07,West,Office Supplies,Corporate,641.77,3,0.2,49.57
+2025-08-15,North,Furniture,Home Office,917.96,11,0.0,149.82
+2026-10-21,South,Furniture,Home Office,308.1,11,0.0,36.87
+2026-06-16,West,Office Supplies,Consumer,594.79,5,0.0,172.32
+2026-03-17,South,Furniture,Home Office,1322.1,5,0.2,-18.9
+2026-02-06,South,Office Supplies,Corporate,1538.99,6,0.2,146.14
+2025-02-16,East,Furniture,Home Office,651.11,13,0.2,13.44
+2025-08-21,East,Office Supplies,Consumer,191.44,7,0.0,22.93
+2025-11-01,South,Office Supplies,Consumer,1008.03,7,0.3,1.25
+2026-06-10,South,Furniture,Corporate,623.8,1,0.1,155.76
+2025-05-23,South,Electronics,Corporate,587.91,14,0.3,-50.71
+2026-02-19,East,Furniture,Home Office,2401.66,2,0.2,227.28
+2026-05-28,East,Office Supplies,Home Office,1559.94,12,0.2,-45.8
+2026-01-08,North,Electronics,Consumer,1414.35,9,0.3,-86.8
+2026-07-20,North,Furniture,Corporate,1068.65,10,0.2,64.0
+2025-09-16,South,Furniture,Corporate,1100.91,2,0.1,140.49
+2026-10-18,West,Furniture,Corporate,1375.22,6,0.2,20.21
+2026-04-16,West,Electronics,Home Office,1756.25,11,0.1,138.94
+2025-01-12,East,Office Supplies,Corporate,1770.26,11,0.3,-138.54
+2025-11-26,East,Furniture,Consumer,470.65,1,0.3,-11.39
+2025-12-24,East,Furniture,Consumer,1275.28,3,0.2,244.39
+2026-02-12,South,Furniture,Home Office,1059.3,2,0.1,250.18
+2026-10-30,West,Furniture,Home Office,2182.79,3,0.2,73.6
+2026-01-08,North,Furniture,Corporate,1596.98,5,0.0,307.76
+2025-01-08,South,Office Supplies,Home Office,1354.63,11,0.0,375.77
+2025-05-02,North,Office Supplies,Consumer,332.72,10,0.0,17.15
+2025-12-14,North,Furniture,Corporate,1533.81,6,0.0,387.55
+2026-11-07,South,Electronics,Consumer,337.15,9,0.2,63.08
+2025-03-31,North,Office Supplies,Corporate,876.16,12,0.0,63.81
+2026-10-10,West,Electronics,Home Office,399.96,11,0.1,16.14
+2026-11-29,North,Office Supplies,Corporate,1745.58,10,0.3,244.71
+2025-11-12,West,Furniture,Corporate,555.32,12,0.3,19.09
+2025-06-27,West,Office Supplies,Consumer,1010.06,12,0.0,54.09
+2026-06-24,West,Furniture,Consumer,2244.4,13,0.0,256.78
+2025-02-10,East,Office Supplies,Corporate,550.58,4,0.0,89.46
+2026-12-05,North,Furniture,Home Office,1294.12,7,0.2,159.47
+2026-05-17,South,Furniture,Home Office,1077.22,6,0.3,89.72
+2025-05-25,South,Furniture,Consumer,94.4,2,0.0,28.21
+2025-07-20,North,Furniture,Home Office,1992.26,10,0.1,143.2
+2026-12-25,East,Electronics,Consumer,219.16,11,0.0,40.45
+2026-04-06,East,Furniture,Home Office,1211.92,11,0.3,40.39
+2026-07-12,West,Electronics,Corporate,1423.66,11,0.0,215.56
+2026-07-01,North,Electronics,Consumer,1589.64,8,0.3,-91.74
+2025-09-10,North,Furniture,Consumer,1737.15,7,0.0,511.35
+2026-01-25,South,Electronics,Corporate,670.52,7,0.1,143.04
+2026-08-17,North,Office Supplies,Consumer,74.45,14,0.0,13.0
+2025-09-13,East,Furniture,Home Office,1822.44,8,0.1,274.84
+2026-12-10,North,Electronics,Home Office,1362.36,12,0.1,77.4
+2026-03-26,South,Furniture,Consumer,2098.49,12,0.0,390.21
+2025-01-10,West,Furniture,Home Office,2062.4,13,0.1,358.33
+2025-08-30,South,Furniture,Consumer,2116.15,14,0.2,166.74
+2025-09-08,South,Electronics,Corporate,1238.48,11,0.0,368.54
+2025-01-05,West,Office Supplies,Consumer,867.39,1,0.0,175.94
+2025-04-29,South,Office Supplies,Corporate,1989.32,13,0.1,184.5
+2026-01-09,South,Electronics,Home Office,1155.67,1,0.1,223.09
+2025-03-06,North,Furniture,Corporate,499.43,8,0.0,46.26
+2025-05-26,North,Electronics,Home Office,2144.69,4,0.2,98.93
+2025-08-12,West,Electronics,Consumer,2212.27,5,0.1,191.89
+2025-08-27,North,Electronics,Home Office,1192.46,8,0.1,128.73
+2025-06-26,North,Furniture,Consumer,235.46,5,0.3,22.47
+2025-10-09,South,Electronics,Consumer,1000.17,10,0.2,71.06
+2025-03-04,East,Furniture,Corporate,2018.67,4,0.2,299.78
+2025-08-05,North,Electronics,Corporate,2259.35,12,0.0,438.59
+2026-11-20,East,Office Supplies,Corporate,548.51,6,0.2,19.48
+2026-04-06,North,Electronics,Corporate,214.09,13,0.0,54.06
+2026-09-02,North,Electronics,Home Office,2199.51,12,0.3,-88.92
+2025-04-15,West,Office Supplies,Home Office,1004.04,5,0.2,6.12
+2025-04-09,West,Furniture,Home Office,1377.31,14,0.1,173.71
+2026-05-26,West,Furniture,Consumer,2421.76,7,0.3,-84.25
+2026-01-20,East,Electronics,Home Office,213.08,14,0.0,11.14
+2026-02-09,South,Office Supplies,Home Office,1638.38,10,0.3,101.7
+2026-06-02,North,Furniture,Home Office,231.56,7,0.0,41.17
+2026-04-21,North,Electronics,Corporate,969.9,13,0.3,11.04
+2026-12-10,North,Office Supplies,Home Office,2019.35,4,0.0,589.13
+2026-10-07,East,Furniture,Consumer,1112.01,12,0.2,103.19
+2026-03-13,West,Furniture,Corporate,2493.1,13,0.1,538.16
+2025-01-23,South,Office Supplies,Consumer,1419.7,5,0.0,120.48
+2026-07-19,East,Office Supplies,Home Office,836.85,13,0.3,35.4
+2026-11-08,West,Office Supplies,Corporate,589.27,3,0.0,157.33
+2026-12-15,East,Office Supplies,Consumer,908.78,4,0.0,177.92
+2026-04-03,South,Electronics,Home Office,962.71,14,0.0,220.95
+2025-03-24,West,Office Supplies,Consumer,218.35,4,0.3,-1.53
+2025-05-25,East,Furniture,Consumer,955.46,3,0.1,22.08
+2025-03-26,South,Furniture,Consumer,1187.38,13,0.2,76.56
+2025-03-19,North,Electronics,Home Office,1820.71,10,0.1,179.56
+2026-04-02,South,Furniture,Home Office,1658.99,5,0.0,442.56
+2025-01-01,North,Furniture,Consumer,1786.48,5,0.3,-69.67
+2025-02-20,East,Office Supplies,Corporate,70.49,11,0.1,17.04
+2026-11-16,West,Furniture,Corporate,583.29,7,0.0,168.88
+2026-12-18,West,Electronics,Home Office,1671.13,4,0.2,19.9
+2026-03-22,East,Office Supplies,Home Office,1235.77,13,0.2,45.74
+2026-03-25,West,Office Supplies,Home Office,63.02,4,0.2,10.96
+2026-05-03,West,Electronics,Home Office,2021.01,9,0.0,589.44
+2025-02-03,North,Office Supplies,Home Office,1943.38,6,0.3,21.1
+2025-12-14,East,Office Supplies,Corporate,1393.63,4,0.1,111.84
+2025-04-05,South,Electronics,Home Office,212.84,2,0.2,17.35
+2025-03-13,North,Office Supplies,Consumer,1927.96,6,0.0,427.9
+2026-07-05,East,Electronics,Consumer,1480.1,2,0.0,175.2
+2025-06-03,North,Electronics,Corporate,1965.8,5,0.1,361.94
+2025-09-07,South,Furniture,Consumer,1891.78,6,0.2,-70.16
+2026-11-05,South,Furniture,Corporate,2017.36,4,0.0,125.73
+2026-03-14,East,Office Supplies,Corporate,1319.12,14,0.1,127.39
+2025-04-28,South,Office Supplies,Consumer,393.8,13,0.3,-4.58
+2025-11-02,North,Electronics,Home Office,1694.34,3,0.3,-35.74
+2025-09-25,South,Office Supplies,Consumer,1570.16,7,0.3,35.73
+2025-02-23,North,Electronics,Consumer,1868.52,2,0.2,56.4
+2025-08-24,North,Electronics,Corporate,466.21,13,0.1,22.41
+2026-01-24,South,Office Supplies,Consumer,527.69,11,0.1,40.83
+2026-02-05,East,Electronics,Corporate,2231.5,14,0.0,655.45
+2026-09-16,West,Furniture,Home Office,1887.45,6,0.0,288.36
+2025-10-30,South,Office Supplies,Home Office,2275.16,13,0.0,366.71
+2025-07-26,North,Furniture,Home Office,1908.85,4,0.1,275.13
+2025-08-17,North,Office Supplies,Consumer,1513.03,6,0.0,447.61
+2026-08-01,South,Electronics,Corporate,1652.63,4,0.1,99.82
+2025-03-16,East,Office Supplies,Home Office,2228.36,4,0.1,379.54
+2026-03-11,East,Furniture,Corporate,1468.08,4,0.3,115.97
+2025-04-13,North,Electronics,Corporate,1599.36,9,0.0,322.8
+2026-02-26,North,Office Supplies,Home Office,433.37,7,0.3,-33.74
+2026-12-05,East,Office Supplies,Home Office,1211.11,3,0.2,144.39
+2025-11-02,West,Office Supplies,Corporate,1805.17,3,0.2,-61.33
+2025-04-08,South,Furniture,Home Office,713.81,6,0.2,70.69
+2025-12-01,North,Furniture,Corporate,545.52,6,0.1,100.86
+2026-03-11,North,Office Supplies,Corporate,818.88,4,0.1,43.19
+2026-03-23,East,Electronics,Home Office,641.68,9,0.1,135.01
+2025-11-04,South,Electronics,Consumer,576.54,4,0.0,33.2
+2025-09-06,East,Furniture,Home Office,1090.88,9,0.3,121.04
+2025-06-15,South,Electronics,Consumer,2274.2,4,0.1,261.72
+2026-04-26,South,Furniture,Corporate,1292.3,2,0.3,-58.93
+2025-12-01,South,Office Supplies,Corporate,510.4,2,0.3,-33.97
+2026-06-26,North,Furniture,Consumer,238.58,5,0.3,33.0
+2025-04-16,West,Furniture,Corporate,1755.58,4,0.0,119.67
+2026-07-17,East,Office Supplies,Consumer,987.86,7,0.0,98.56
+2025-03-22,West,Electronics,Consumer,2063.49,14,0.2,76.26
+2025-05-13,East,Furniture,Corporate,1665.8,11,0.2,175.01
+2025-05-18,South,Furniture,Consumer,2000.79,5,0.3,72.43
+2025-07-03,North,Office Supplies,Home Office,716.27,6,0.2,-13.31
+2026-02-05,West,Electronics,Home Office,1746.28,10,0.3,-48.14
+2025-11-26,North,Furniture,Corporate,696.95,4,0.0,76.45
+2026-05-23,East,Office Supplies,Corporate,2350.72,13,0.0,243.03
+2025-03-10,North,Furniture,Consumer,1609.12,12,0.0,245.85
+2026-06-30,North,Office Supplies,Consumer,845.05,2,0.1,148.74
+2025-02-22,West,Electronics,Consumer,710.3,13,0.3,-32.42
+2026-03-26,South,Electronics,Consumer,517.77,10,0.0,73.35
+2025-07-24,North,Electronics,Home Office,1751.87,9,0.3,-3.98
+2025-05-06,South,Electronics,Home Office,585.85,10,0.2,113.72
+2025-02-12,East,Furniture,Corporate,1508.49,7,0.2,284.6
+2025-04-21,North,Furniture,Consumer,698.36,4,0.0,174.61
+2026-10-25,West,Electronics,Consumer,1671.82,3,0.3,-66.18
+2025-07-02,East,Electronics,Corporate,2046.6,10,0.0,137.14
+2025-04-05,East,Electronics,Consumer,1956.16,14,0.2,57.17
+2026-01-09,West,Furniture,Consumer,1914.09,3,0.0,223.37
+2026-06-04,North,Electronics,Consumer,509.92,9,0.3,13.5
+2025-12-26,North,Electronics,Consumer,266.54,5,0.2,38.5
+2026-11-27,East,Electronics,Consumer,1762.42,13,0.1,378.18
+2025-10-08,North,Office Supplies,Corporate,952.45,3,0.2,153.55
+2025-07-14,South,Electronics,Consumer,1109.25,5,0.1,99.74
+2025-07-14,West,Office Supplies,Corporate,126.32,2,0.0,28.02
+2026-10-29,South,Office Supplies,Consumer,685.96,11,0.0,87.95
+2025-04-03,North,Electronics,Home Office,132.51,4,0.3,-11.23
+2026-11-03,East,Office Supplies,Home Office,2204.01,10,0.1,386.56
+2025-03-02,West,Electronics,Home Office,646.32,2,0.0,33.9
+2026-09-26,North,Furniture,Home Office,1415.48,2,0.1,144.8
+2025-02-20,North,Furniture,Corporate,145.5,12,0.0,19.26
+2026-02-07,East,Furniture,Corporate,1683.78,8,0.2,207.68
+2025-01-05,East,Furniture,Consumer,841.42,1,0.0,203.25
+2026-04-11,South,Office Supplies,Home Office,2249.9,14,0.3,-53.94
+2026-08-27,West,Electronics,Corporate,2225.89,7,0.2,340.35
+2026-11-13,West,Electronics,Consumer,846.96,5,0.3,-22.46
+2026-06-18,East,Electronics,Consumer,2257.35,11,0.2,139.01
+2026-02-09,South,Furniture,Corporate,2490.59,8,0.1,452.68
+2026-05-28,West,Furniture,Home Office,2072.27,1,0.3,151.75
+2026-10-07,East,Electronics,Consumer,2119.93,11,0.0,629.28
+2025-08-21,North,Furniture,Home Office,660.07,7,0.1,37.16
+2026-06-08,West,Electronics,Home Office,1462.92,5,0.0,315.38
+2025-12-12,South,Electronics,Home Office,214.78,4,0.2,22.0
+2025-02-15,South,Electronics,Consumer,282.55,7,0.2,50.51
+2026-06-30,South,Electronics,Home Office,2497.29,10,0.0,222.48
+2025-03-19,North,Electronics,Consumer,850.27,2,0.0,202.32
+2026-12-31,West,Electronics,Home Office,1883.05,12,0.1,267.52
+2025-03-14,West,Electronics,Consumer,2026.33,1,0.0,240.46
+2025-09-06,North,Furniture,Home Office,2152.16,1,0.3,40.05
+2025-02-16,West,Electronics,Corporate,2494.19,11,0.3,-41.29
+2025-05-01,North,Electronics,Home Office,641.67,12,0.0,125.02
+2025-08-02,North,Furniture,Home Office,148.86,1,0.3,18.2
+2025-08-27,North,Furniture,Consumer,1057.42,12,0.0,203.37
+2025-02-25,South,Furniture,Consumer,368.7,5,0.1,58.23
+2025-12-16,West,Electronics,Home Office,104.94,10,0.3,3.12
+2025-04-17,North,Office Supplies,Corporate,933.05,7,0.3,-81.37
+2025-02-17,West,Office Supplies,Corporate,1970.16,2,0.0,213.2
+2026-07-27,South,Furniture,Consumer,1437.14,10,0.3,33.05
+2025-12-03,North,Office Supplies,Corporate,816.31,8,0.2,22.5
+2025-01-26,East,Furniture,Home Office,1653.14,4,0.1,75.12
+2025-09-14,South,Electronics,Consumer,618.44,12,0.1,77.94
+2025-01-08,East,Office Supplies,Home Office,85.23,3,0.3,-1.64
+2026-09-17,West,Electronics,Consumer,1922.67,10,0.3,-68.2
+2025-09-10,West,Office Supplies,Consumer,1578.17,11,0.2,104.15
+2026-11-23,South,Electronics,Consumer,1917.64,8,0.2,-31.98
+2026-12-20,West,Office Supplies,Consumer,145.4,2,0.3,19.18
+2025-10-30,East,Electronics,Corporate,2100.94,11,0.3,245.65
+2026-10-01,North,Electronics,Home Office,1567.84,11,0.2,198.97
+2025-02-25,North,Office Supplies,Home Office,1430.32,13,0.0,109.5
+2026-12-27,North,Electronics,Home Office,1580.3,3,0.2,227.51
+2026-06-10,South,Electronics,Consumer,2167.86,12,0.0,546.28
+2026-04-19,West,Electronics,Corporate,1487.99,3,0.1,285.61
+2025-01-28,East,Office Supplies,Home Office,1473.33,10,0.1,41.98
+2025-03-19,West,Office Supplies,Corporate,2477.16,11,0.2,274.91
+2025-08-04,West,Electronics,Consumer,1903.99,1,0.0,492.34
+2026-01-21,West,Electronics,Home Office,1133.62,6,0.2,106.94
+2025-12-31,North,Office Supplies,Corporate,1783.12,2,0.2,199.0
+2026-10-28,East,Office Supplies,Consumer,1003.61,1,0.0,165.19
+2026-06-10,East,Electronics,Corporate,610.74,2,0.2,50.19
+2026-11-30,West,Electronics,Home Office,1512.29,12,0.1,13.0
+2025-11-08,North,Electronics,Home Office,2324.05,6,0.3,138.84
+2025-01-07,North,Furniture,Consumer,2326.39,14,0.3,-185.27
+2025-01-03,East,Office Supplies,Consumer,887.67,4,0.2,52.15
+2026-09-15,North,Furniture,Consumer,1342.81,6,0.0,165.39
+2025-12-29,North,Office Supplies,Corporate,568.51,12,0.0,105.95
+2026-05-23,North,Office Supplies,Corporate,2489.3,9,0.1,83.03
+2025-10-01,South,Office Supplies,Corporate,2453.74,13,0.0,546.97
+2026-05-21,West,Office Supplies,Consumer,1641.3,10,0.0,408.28
+2025-01-15,East,Office Supplies,Home Office,2020.81,12,0.1,82.53
+2025-07-11,East,Office Supplies,Home Office,1802.0,10,0.2,-43.11
+2026-09-23,South,Office Supplies,Corporate,1503.24,8,0.3,-95.64
+2026-04-30,West,Furniture,Corporate,180.7,1,0.1,39.62
+2025-01-28,East,Electronics,Home Office,1164.17,13,0.2,95.52
+2026-12-15,North,Electronics,Home Office,1703.23,8,0.1,198.96
+2025-02-08,East,Furniture,Corporate,1709.95,9,0.2,-39.88
+2025-09-30,North,Furniture,Corporate,964.15,6,0.1,156.57
+2025-08-19,South,Furniture,Home Office,2357.15,10,0.2,393.64
+2025-03-27,North,Furniture,Consumer,460.02,5,0.1,95.25
+2026-04-19,East,Office Supplies,Corporate,1275.88,6,0.2,135.9
+2025-05-06,East,Electronics,Home Office,1742.67,13,0.1,32.8
+2026-06-21,East,Office Supplies,Home Office,1757.98,6,0.3,-126.4
+2025-05-25,South,Electronics,Home Office,1639.17,9,0.3,-143.71
+2026-06-09,South,Electronics,Home Office,724.46,4,0.0,82.86
+2025-07-31,West,Furniture,Consumer,432.71,2,0.2,-6.96
+2025-01-25,East,Office Supplies,Home Office,1608.05,11,0.1,104.54
+2026-08-03,North,Furniture,Corporate,1518.29,11,0.2,70.24
+2026-01-29,South,Office Supplies,Consumer,489.42,9,0.3,66.44
+2025-03-08,East,Electronics,Home Office,1777.59,2,0.2,182.37
+2025-08-21,East,Furniture,Consumer,1165.17,10,0.1,243.22
+2025-04-19,South,Furniture,Corporate,1686.01,9,0.2,215.11
+2025-05-26,West,Electronics,Home Office,2101.55,2,0.1,59.11
+2025-04-21,South,Electronics,Corporate,465.83,12,0.3,39.12
+2025-08-16,South,Electronics,Home Office,96.9,8,0.3,-3.03
+2025-04-21,North,Furniture,Home Office,1958.8,9,0.3,117.09
+2026-04-15,North,Office Supplies,Home Office,1543.76,12,0.0,208.78
+2025-02-03,West,Furniture,Home Office,1764.12,10,0.3,263.59
+2026-09-15,East,Office Supplies,Home Office,2103.48,9,0.2,33.42
+2026-01-04,South,Furniture,Consumer,2016.89,10,0.0,241.59
+2026-08-18,West,Furniture,Home Office,2404.25,9,0.3,318.97
+2026-07-08,North,Electronics,Home Office,1363.04,2,0.2,-59.75
+2026-03-01,South,Office Supplies,Consumer,1246.81,4,0.2,154.82
+2026-09-05,East,Furniture,Consumer,1034.62,7,0.2,135.88
+2026-06-02,North,Furniture,Consumer,426.54,12,0.1,89.19
+2026-11-23,North,Electronics,Consumer,1452.89,2,0.0,426.58
+2025-10-09,North,Electronics,Consumer,728.68,1,0.2,141.29
+2025-11-16,West,Office Supplies,Consumer,2307.2,3,0.1,37.65
+2026-03-19,East,Furniture,Home Office,1478.82,12,0.3,155.96
+2025-11-11,South,Office Supplies,Home Office,1502.46,4,0.2,167.64
+2026-01-12,West,Furniture,Corporate,919.57,8,0.1,148.82
+2025-10-16,West,Office Supplies,Home Office,177.37,6,0.2,-3.18
+2026-03-13,West,Electronics,Home Office,127.77,11,0.0,27.16
+2026-10-24,North,Furniture,Consumer,1087.17,2,0.0,321.39
+2025-10-04,East,Office Supplies,Consumer,257.19,9,0.3,32.91
+2026-12-11,West,Electronics,Home Office,1536.78,14,0.2,91.87
+2026-08-05,South,Electronics,Corporate,2208.38,2,0.1,22.06
+2026-05-18,East,Office Supplies,Consumer,2213.14,13,0.3,-20.86
+2026-09-16,South,Furniture,Home Office,1664.66,12,0.2,260.68
+2026-05-31,East,Furniture,Home Office,567.52,5,0.3,42.78
+2025-12-16,South,Electronics,Corporate,2164.34,12,0.1,248.54
+2026-03-22,North,Furniture,Corporate,2220.93,4,0.3,-191.5
+2025-12-16,West,Furniture,Consumer,531.8,13,0.3,3.58
+2026-08-30,South,Furniture,Corporate,1856.69,7,0.3,32.04
+2026-10-26,East,Electronics,Home Office,751.97,8,0.2,136.96
+2025-05-17,West,Office Supplies,Home Office,2016.47,5,0.1,323.18
+2025-08-31,West,Furniture,Corporate,2493.23,10,0.0,318.92
+2026-06-27,East,Electronics,Corporate,123.56,14,0.2,10.05
+2025-02-09,South,Electronics,Corporate,2248.55,14,0.0,149.56
+2025-08-17,North,Office Supplies,Corporate,1575.44,5,0.0,461.83
+2026-07-02,North,Furniture,Consumer,2434.79,2,0.2,97.43
+2025-08-11,South,Furniture,Corporate,1189.27,8,0.2,82.61
+2025-01-06,West,Office Supplies,Consumer,2126.1,14,0.1,188.84
+2025-11-18,West,Office Supplies,Home Office,202.87,2,0.1,34.62
+2026-04-13,West,Electronics,Corporate,871.43,10,0.3,57.13
+2025-03-16,West,Electronics,Consumer,214.19,12,0.0,49.01
+2025-01-04,South,Office Supplies,Corporate,2439.59,6,0.1,163.54
+2026-10-08,West,Furniture,Home Office,2051.59,8,0.3,-43.25
+2025-04-28,East,Electronics,Home Office,2138.74,6,0.1,66.97
+2026-08-29,West,Electronics,Home Office,2348.01,4,0.2,267.39
+2026-05-19,North,Furniture,Corporate,258.5,13,0.1,2.57
+2026-07-28,West,Electronics,Corporate,994.71,4,0.0,198.37
+2026-03-17,South,Furniture,Consumer,224.04,6,0.1,48.71
+2025-07-13,North,Furniture,Home Office,566.44,14,0.0,154.47
+2026-12-16,South,Furniture,Corporate,611.95,13,0.2,38.1
+2026-01-27,South,Office Supplies,Home Office,1199.31,4,0.0,197.68
+2025-01-26,North,Office Supplies,Home Office,707.98,8,0.1,13.62
+2026-03-11,South,Office Supplies,Consumer,297.4,9,0.3,20.13
+2025-06-22,South,Furniture,Consumer,460.35,1,0.2,71.5
+2025-10-27,West,Furniture,Consumer,410.83,13,0.1,25.13
+2026-10-07,East,Office Supplies,Consumer,2434.04,4,0.2,134.66
+2025-11-22,South,Electronics,Home Office,1910.27,4,0.2,305.09
+2026-02-14,South,Furniture,Consumer,2421.02,2,0.1,530.88
+2025-04-28,South,Electronics,Consumer,1127.36,6,0.1,68.54
+2026-12-25,West,Electronics,Consumer,732.0,3,0.3,27.55
+2025-08-13,East,Furniture,Consumer,2005.82,7,0.2,-3.76
+2026-06-16,North,Furniture,Home Office,849.32,13,0.2,-20.83
+2025-04-23,West,Electronics,Consumer,783.49,11,0.1,178.46
+2025-05-20,West,Electronics,Home Office,619.64,11,0.0,158.09
+2026-07-13,East,Office Supplies,Corporate,367.71,5,0.1,69.87
+2025-01-01,East,Office Supplies,Home Office,678.33,4,0.2,-25.65
+2025-03-31,West,Furniture,Home Office,920.53,5,0.1,194.17
+2026-10-16,North,Office Supplies,Consumer,1701.29,8,0.3,16.18
+2025-11-16,West,Office Supplies,Corporate,203.28,3,0.0,27.56
+2026-07-04,East,Office Supplies,Corporate,565.74,14,0.1,77.29
+2025-05-19,North,Office Supplies,Corporate,2032.11,7,0.3,-156.8
+2026-05-26,East,Electronics,Corporate,409.96,14,0.2,57.05
+2025-09-16,North,Furniture,Home Office,889.48,6,0.1,129.52
+2026-11-04,South,Office Supplies,Corporate,2168.41,12,0.2,-7.27
+2026-11-21,East,Electronics,Home Office,429.57,1,0.3,-22.74
+2025-01-10,East,Electronics,Home Office,252.71,13,0.2,-1.0
+2025-09-18,West,Electronics,Home Office,1237.12,7,0.3,-106.08
+2026-10-12,East,Office Supplies,Corporate,790.93,14,0.3,37.13
+2025-06-21,East,Office Supplies,Consumer,1430.35,13,0.3,157.46
+2025-01-13,South,Furniture,Consumer,2019.32,7,0.1,8.83
+2025-06-17,East,Office Supplies,Corporate,386.01,14,0.2,-14.57
+2026-10-04,South,Office Supplies,Consumer,1472.71,12,0.2,137.25
+2026-08-19,South,Electronics,Consumer,1288.5,1,0.0,328.41
+2025-11-17,South,Furniture,Home Office,402.99,9,0.0,53.07
+2025-11-15,South,Office Supplies,Home Office,1578.8,6,0.0,216.93
+2026-09-05,North,Office Supplies,Corporate,720.42,12,0.0,143.43

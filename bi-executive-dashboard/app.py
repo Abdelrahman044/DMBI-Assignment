@@ -7,9 +7,8 @@ st.set_page_config(page_title="Executive BI Dashboard", page_icon="📊", layout
 
 @st.cache_data
 def load_data():
-    csv_path = Path(__file__).parent / "data" / "retail_sales.csv"
-        df = pd.read_csv(csv_path)
-        df["Order_Date"] = pd.to_datetime(df["Order_Date"])
+    df = pd.read_csv(Path("data") / "retail_sales.csv")
+    df["Order_Date"] = pd.to_datetime(df["Order_Date"])
     df["Year_Month"] = df["Order_Date"].dt.to_period("M").astype(str)
     return df
 
